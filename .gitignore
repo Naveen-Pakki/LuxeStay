@@ -1,0 +1,30 @@
+# Dependencies & Build Outputs
+FrontEnd/node_modules/
+FrontEnd/dist/
+Backend/target/
+Backend/data/
+
+# Environment & Local Secrets
+.env
+.env.local
+FrontEnd/.env
+Backend/.env
+Backend/src/main/resources/application-local.yml
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE & Editor
+.idea/
+.vscode/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Files
+.DS_Store
+Thumbs.db
